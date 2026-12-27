@@ -15,7 +15,7 @@ function sidebar(dir: string, prefix = ''): any[] {
   const pages = entries.filter(e => e.isFile() && e.name.endsWith('.md') && (prefix || e.name !== 'index.md'))
     .map(e => ({
       text: readFileSync(join(dir, e.name), 'utf8').match(/^#\s+(.+)$/m)?.[1]?.trim() || humanize(e.name.replace(/\.md$/, '')),
-      link: prefix + '/' + e.name.replace(/\.md$/, '')
+      link: e.name === 'index.md' ? prefix + '/' : prefix + '/' + e.name.replace(/\.md$/, '')
     }))
   const groups = entries.filter(e => e.isDirectory()).map(e => ({
     text: humanize(e.name), collapsed: false,
