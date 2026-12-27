@@ -1,144 +1,174 @@
-/* Design tokens: edit these to change the site-wide palette. */
+/* Global theme tokens. Customize colors here; content lives in docs/index.md. */
 :root {
-  --vp-c-bg: #f9fbfc;
-  --vp-c-bg-alt: #f0f5f6;
-  --vp-c-bg-soft: #eaf1f2;
+  --vp-c-bg: #f8fafc;
+  --vp-c-bg-alt: #f0f3f8;
+  --vp-c-bg-soft: #e9edf6;
   --vp-c-bg-elv: #fff;
-  --vp-c-text-1: #12282e;
-  --vp-c-text-2: #425d65;
-  --vp-c-text-3: #637b83;
-  --vp-c-divider: #dce6e8;
-  --vp-c-border: #cfdddf;
-  --vp-c-brand-1: #006c61;
-  --vp-c-brand-2: #087c70;
-  --vp-c-brand-3: #07695e;
-  --vp-c-brand-soft: rgba(0, 108, 97, .10);
-  --vp-button-brand-bg: #07695e;
-  --vp-button-brand-hover-bg: #005348;
+  --vp-c-text-1: #17213a;
+  --vp-c-text-2: #526078;
+  --vp-c-text-3: #68758a;
+  --vp-c-divider: #dce3ed;
+  --vp-c-border: #cdd7e6;
+  --vp-c-brand-1: #5145cd;
+  --vp-c-brand-2: #4438b6;
+  --vp-c-brand-3: #5145cd;
+  --vp-c-brand-soft: rgba(81,69,205,.10);
+  --vp-button-brand-bg: #5145cd;
+  --vp-button-brand-hover-bg: #4034ad;
   --vp-button-brand-text: #fff;
   --vp-button-brand-hover-text: #fff;
   --vp-font-family-base: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --hotrod-panel: #fff;
-  --hotrod-accent: #006c61;
-  --hotrod-grid: rgba(0, 108, 97, .07);
-  --hotrod-shadow: 0 16px 50px rgba(30, 66, 75, .08);
+  --hr-card: #fff;
+  --hr-hero-bg: #edf0ff;
+  --hr-hero-glow: rgba(103,93,222,.20);
+  --hr-grid: rgba(79,70,181,.055);
+  --hr-icon-purple: #5345c8;
+  --hr-icon-blue: #1c6baf;
+  --hr-icon-mint: #087d68;
+  --hr-icon-amber: #a45b0a;
+  --hr-shadow: 0 12px 32px rgba(37,44,89,.06);
 }
 .dark {
-  --vp-c-bg: #0e171c;
-  --vp-c-bg-alt: #101e25;
-  --vp-c-bg-soft: #15252d;
-  --vp-c-bg-elv: #182b34;
-  --vp-c-text-1: #e6f4f3;
-  --vp-c-text-2: #adc2c6;
-  --vp-c-text-3: #91a8ad;
-  --vp-c-divider: #283d45;
-  --vp-c-border: #345059;
-  --vp-c-brand-1: #69dec4;
-  --vp-c-brand-2: #4bc7b0;
-  --vp-c-brand-3: #278f80;
-  --vp-c-brand-soft: rgba(105, 222, 196, .12);
-  --vp-button-brand-bg: #69dec4;
-  --vp-button-brand-hover-bg: #9af0dd;
-  --vp-button-brand-text: #08251e;
-  --vp-button-brand-hover-text: #08251e;
-  --hotrod-panel: #132229;
-  --hotrod-accent: #69dec4;
-  --hotrod-grid: rgba(105, 222, 196, .07);
-  --hotrod-shadow: 0 16px 50px rgba(0, 0, 0, .20);
+  --vp-c-bg: #0e1321;
+  --vp-c-bg-alt: #151c2d;
+  --vp-c-bg-soft: #1b2539;
+  --vp-c-bg-elv: #202b42;
+  --vp-c-text-1: #edf1ff;
+  --vp-c-text-2: #b8c2d9;
+  --vp-c-text-3: #99a8c3;
+  --vp-c-divider: #2a3550;
+  --vp-c-border: #394665;
+  --vp-c-brand-1: #afa8ff;
+  --vp-c-brand-2: #9c92ff;
+  --vp-c-brand-3: #7365e8;
+  --vp-c-brand-soft: rgba(175,168,255,.13);
+  --vp-button-brand-bg: #ae9fff;
+  --vp-button-brand-hover-bg: #c4b8ff;
+  --vp-button-brand-text: #161131;
+  --vp-button-brand-hover-text: #161131;
+  --hr-card: #161e30;
+  --hr-hero-bg: #191c36;
+  --hr-hero-glow: rgba(110,86,255,.25);
+  --hr-grid: rgba(175,168,255,.055);
+  --hr-icon-purple: #b2a7ff;
+  --hr-icon-blue: #7bc5ff;
+  --hr-icon-mint: #65dec0;
+  --hr-icon-amber: #f5bc72;
+  --hr-shadow: 0 12px 32px rgba(4,8,18,.20);
 }
 
-/* Documentation shell: preserve VitePress navigation and accessibility. */
-.VPNavBarTitle .title { font-weight: 750; letter-spacing: -.035em; }
+/* Documentation shell: no clipping of long headings, links or code. */
+.VPNavBarTitle .title { font-weight: 750; letter-spacing: -.025em; }
 .VPNavBar { border-bottom: 1px solid var(--vp-c-divider); }
 .VPSidebar { border-right: 1px solid var(--vp-c-divider); }
 .VPSidebarItem .link { border-radius: 7px; }
 .VPSidebarItem.is-active > .item > .link { background: var(--vp-c-brand-soft); }
-.VPDoc .vp-doc h1 { font-size: clamp(32px, 5vw, 42px); letter-spacing: -.035em; line-height: 1.15; }
-.VPDoc .vp-doc h2 { letter-spacing: -.02em; }
-.vp-doc div[class*="language-"] { border: 1px solid var(--vp-c-divider); border-radius: 12px; }
-.vp-doc .custom-block { border-radius: 10px; }
-.VPDocFooter .pager-link { border-radius: 12px; }
-.VPHome { padding-bottom: 48px !important; }
-.VPHome .VPHomeContent > .container { max-width: 1240px; padding: 0 32px; }
+.VPDoc .vp-doc { min-width: 0; overflow-wrap: anywhere; }
+.VPDoc .vp-doc h1 { font-size: clamp(30px,5vw,42px); line-height: 1.18; letter-spacing: -.035em; }
+.VPDoc .vp-doc h2 { letter-spacing: -.025em; }
+.VPDoc .vp-doc table { max-width: 100%; overflow-x: auto; }
+.vp-doc div[class*="language-"] { border: 1px solid var(--vp-c-divider); border-radius: 12px; max-width: 100%; }
+.vp-doc div[class*="language-"] pre { max-width: 100%; overflow-x: auto; }
+.vp-doc .custom-block, .VPDocFooter .pager-link { border-radius: 10px; overflow-wrap: anywhere; }
+.VPHome { padding-bottom: 36px !important; }
+.VPHome .VPHomeContent > .container { max-width: 1160px; width: 100%; padding: 0 clamp(14px,3vw,32px); box-sizing: border-box; }
 
-/* Home layout. All text is managed from docs/index.md. */
-.hotrod-landing { max-width: 1160px; margin: 0 auto; padding: 44px 0 8px; }
-.hotrod-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.13fr) minmax(0, .87fr);
-  gap: 48px;
-  align-items: center;
-  padding: clamp(26px, 4vw, 48px);
+/* Home: content-first, responsive, with an original icon system. */
+.hr-home { width: 100%; max-width: 1080px; margin: 0 auto; padding: 32px 0 12px; color: var(--vp-c-text-1); }
+.hr-home, .hr-home * { box-sizing: border-box; min-width: 0; }
+.hr-home :is(h1,h2,h3,p,a,span) { overflow-wrap: anywhere; word-break: normal; }
+.hr-home a { text-decoration: none; }
+.hr-hero {
+  isolation: isolate;
+  position: relative;
+  text-align: center;
+  padding: clamp(32px,5vw,65px) clamp(18px,5vw,65px);
+  border-radius: 26px;
   border: 1px solid var(--vp-c-divider);
-  border-radius: 22px;
-  background: radial-gradient(ellipse at 92% 10%, var(--vp-c-brand-soft), transparent 58%), var(--hotrod-panel);
-  box-shadow: var(--hotrod-shadow);
+  background: radial-gradient(ellipse at 50% 5%, var(--hr-hero-glow), transparent 68%),
+    radial-gradient(ellipse at 95% 100%, var(--vp-c-brand-soft), transparent 50%),
+    var(--hr-hero-bg);
+  box-shadow: var(--hr-shadow);
 }
-.hotrod-landing .hotrod-eyebrow { margin: 0 0 16px; color: var(--hotrod-accent); font-weight: 700; font-size: 13px; letter-spacing: .045em; }
-.hotrod-landing .hotrod-hero h1 {
-  margin: 0; border: 0; padding: 0; color: var(--vp-c-text-1);
-  font-size: clamp(36px, 4.25vw, 62px); line-height: 1.06; letter-spacing: -.055em; font-weight: 760;
+.hr-hero::before {
+  content: ''; position: absolute; z-index: -1; inset: 0; border-radius: inherit; pointer-events: none;
+  background-image: linear-gradient(var(--hr-grid) 1px, transparent 1px), linear-gradient(90deg,var(--hr-grid) 1px,transparent 1px);
+  background-size: 32px 32px;
+  mask-image: radial-gradient(ellipse at center, transparent 25%, #000 85%);
 }
-.hotrod-hero h1 span { color: var(--hotrod-accent); }
-.hotrod-landing .hotrod-lead { margin: 22px 0 0; max-width: 460px; font-size: 18px; line-height: 1.65; color: var(--vp-c-text-2); }
-.hotrod-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 27px; }
-.hotrod-landing .hotrod-button {
-  display: inline-flex; gap: 10px; align-items: center; justify-content: center;
-  min-height: 46px; padding: 0 19px; border-radius: 9px;
-  font-size: 14px; font-weight: 680; text-decoration: none; transition: background .15s, border-color .15s;
+.hr-hero-mark {
+  display: grid; place-items: center; width: 61px; height: 61px; margin: 0 auto 17px;
+  color: var(--vp-c-button-brand-text, var(--vp-button-brand-text)); background: var(--vp-button-brand-bg);
+  border-radius: 18px; box-shadow: 0 8px 26px var(--hr-hero-glow); transform: rotate(-5deg);
 }
-.hotrod-landing .hotrod-primary { background: var(--vp-button-brand-bg); color: var(--vp-button-brand-text); }
-.hotrod-landing .hotrod-primary:hover { background: var(--vp-button-brand-hover-bg); color: var(--vp-button-brand-hover-text); }
-.hotrod-landing .hotrod-secondary { background: var(--vp-c-bg); color: var(--vp-c-text-1); border: 1px solid var(--vp-c-border); }
-.hotrod-landing .hotrod-secondary:hover { color: var(--hotrod-accent); border-color: var(--hotrod-accent); }
-.hotrod-flow {
-  position: relative; overflow: hidden; background-color: var(--vp-c-bg-alt);
-  background-image: linear-gradient(var(--hotrod-grid) 1px, transparent 1px), linear-gradient(90deg, var(--hotrod-grid) 1px, transparent 1px);
-  background-size: 24px 24px; padding: 24px;
-  border: 1px solid var(--vp-c-divider); border-radius: 15px;
+.hr-hero-mark svg { width: 35px; height: 35px; transform: rotate(5deg); }
+.hr-home .hr-eyebrow { margin: 0 0 14px; color: var(--vp-c-brand-1); font-size: 13px; font-weight: 650; line-height: 1.45; }
+.hr-home .hr-hero h1 {
+  margin: 0 auto; padding: 0; border: 0; max-width: 850px;
+  font-size: clamp(33px,5.1vw,65px); line-height: 1.08; letter-spacing: -.052em;
+  font-weight: 760; color: var(--vp-c-text-1);
 }
-.hotrod-landing .hotrod-flow-label { margin: 0 0 16px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--vp-c-text-2); }
-.hotrod-landing .hotrod-flow-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 20px; }
-.hotrod-landing .hotrod-flow-row {
-  position: relative; display: flex; gap: 13px; align-items: center;
-  list-style: none; margin: 0; padding: 13px; border-radius: 10px;
-  border: 1px solid var(--vp-c-divider); background: var(--hotrod-panel);
+.hr-hero h1 span { color: var(--vp-c-brand-1); }
+.hr-home .hr-lead { max-width: 620px; margin: 18px auto 0; font-size: clamp(15px,1.8vw,18px); line-height: 1.62; color: var(--vp-c-text-2); }
+.hr-actions { display: flex; flex-wrap: wrap; align-items: stretch; justify-content: center; gap: 12px; margin-top: 25px; }
+.hr-home .hr-button {
+  display: inline-flex; gap: 9px; align-items: center; justify-content: center; text-align: center;
+  min-height: 46px; padding: 10px 18px; border-radius: 10px; border: 1px solid transparent;
+  font-size: 14px; line-height: 1.4; font-weight: 680; text-decoration: none;
+  transition: background .16s, border-color .16s, transform .16s;
 }
-.hotrod-flow-row + .hotrod-flow-row::before { content: ''; position: absolute; height: 20px; width: 1px; background: var(--hotrod-accent); left: 32px; bottom: 100%; }
-.hotrod-flow-node {
-  display: grid; place-items: center; width: 38px; height: 38px; flex: 0 0 38px;
-  border-radius: 8px; border: 1px solid var(--vp-c-border); background: var(--vp-c-brand-soft); color: var(--hotrod-accent);
-  font-family: var(--vp-font-family-mono); font-weight: 700; font-size: 11px;
+.hr-button svg { width: 18px; height: 18px; flex-shrink: 0; }
+.hr-home .hr-primary { background: var(--vp-button-brand-bg); color: var(--vp-button-brand-text); }
+.hr-home .hr-primary:hover { background: var(--vp-button-brand-hover-bg); color: var(--vp-button-brand-hover-text); transform: translateY(-2px); }
+.hr-home .hr-secondary { background: var(--hr-card); color: var(--vp-c-text-1); border-color: var(--vp-c-border); }
+.hr-home .hr-secondary:hover { color: var(--vp-c-brand-1); border-color: var(--vp-c-brand-1); transform: translateY(-2px); }
+.hr-home .hr-section-title { display: flex; align-items: center; gap: 10px; padding: 0; margin: 32px 0 15px; border: 0; font-size: 21px; line-height: 1.3; letter-spacing: -.025em; }
+.hr-section-title svg { flex: 0 0 22px; color: var(--vp-c-brand-1); }
+.hr-card-grid { display: grid; gap: 13px; grid-template-columns: repeat(2, minmax(0,1fr)); }
+.hr-home .hr-card {
+  display: grid; align-items: center; grid-template-columns: 48px minmax(0,1fr) 20px; gap: 15px;
+  min-height: 114px; padding: 19px; border: 1px solid var(--vp-c-divider); border-radius: 15px;
+  background: var(--hr-card); color: var(--vp-c-text-1); text-decoration: none; box-shadow: var(--hr-shadow);
+  transition: transform .18s, border-color .18s;
 }
-.hotrod-flow-row strong { display: block; font-size: 14px; color: var(--vp-c-text-1); line-height: 1.4; }
-.hotrod-flow-row small { display: block; color: var(--vp-c-text-2); font-size: 12px; line-height: 1.45; }
-.hotrod-landing .hotrod-section-title { font-size: 22px; letter-spacing: -.035em; margin: 36px 0 17px; padding: 0; border: 0; }
-.hotrod-card-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 15px; }
-.hotrod-landing .hotrod-card {
-  display: flex; flex-direction: column; min-height: 165px; padding: 21px;
-  border: 1px solid var(--vp-c-divider); border-radius: 13px; background: var(--hotrod-panel);
-  color: var(--vp-c-text-1); text-decoration: none; box-shadow: 0 3px 10px rgba(25,60,65,.025);
-  transition: border-color .15s, background .15s;
+.hr-home .hr-card:hover { border-color: var(--vp-c-brand-1); transform: translateY(-2px); }
+.hr-icon-tile { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 12px; background: color-mix(in srgb, currentColor 11%, transparent); }
+.hr-icon-tile svg { width: 25px; height: 25px; }
+.hr-purple { color: var(--hr-icon-purple); }
+.hr-blue { color: var(--hr-icon-blue); }
+.hr-mint { color: var(--hr-icon-mint); }
+.hr-amber { color: var(--hr-icon-amber); }
+.hr-card-copy { min-width: 0; }
+.hr-home .hr-card h3 { margin: 0 0 6px; padding: 0; font-size: 17px; font-weight: 710; line-height: 1.3; color: var(--vp-c-text-1); }
+.hr-home .hr-card p { margin: 0; font-size: 14px; line-height: 1.48; color: var(--vp-c-text-2); }
+.hr-card-arrow { color: var(--vp-c-text-3); width: 20px; height: 20px; }
+.hr-card:hover .hr-card-arrow { color: var(--vp-c-brand-1); }
+.hr-note { display: flex; align-items: flex-start; gap: 11px; margin: 22px 0 0; padding: 14px 16px; border: 1px solid var(--vp-c-divider); border-radius: 12px; background: var(--vp-c-bg-alt); }
+.hr-note svg { flex: 0 0 20px; color: var(--vp-c-brand-1); margin-top: 1px; }
+.hr-home .hr-note p { margin: 0; font-size: 13px; line-height: 1.55; color: var(--vp-c-text-2); }
+.hr-home a:focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: 3px; }
+@media (max-width: 760px) {
+  .hr-home { padding-top: 23px; }
+  .hr-hero { border-radius: 19px; padding: 34px 20px; }
+  .hr-card-grid { grid-template-columns: 1fr; }
+  .hr-home .hr-card { min-height: 0; }
 }
-.hotrod-landing .hotrod-card:hover { border-color: var(--hotrod-accent); background: var(--vp-c-bg-alt); }
-.hotrod-card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-.hotrod-card-icon { font-size: 12px; font-weight: 700; color: var(--hotrod-accent); border-radius: 6px; background: var(--vp-c-brand-soft); padding: 5px 8px; font-family: var(--vp-font-family-mono); }
-.hotrod-card-arrow { color: var(--hotrod-accent); font-size: 18px; }
-.hotrod-landing .hotrod-card h3 { margin: 15px 0 6px; font-size: 17px; font-weight: 700; line-height: 1.3; }
-.hotrod-landing .hotrod-card p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--vp-c-text-2); }
-.hotrod-landing .hotrod-note { font-size: 13px; color: var(--vp-c-text-2); line-height: 1.6; margin: 22px 0 0; padding-left: 12px; border-left: 2px solid var(--hotrod-accent); }
-.hotrod-landing a:focus-visible { outline: 2px solid var(--hotrod-accent); outline-offset: 3px; }
-@media (max-width: 850px) {
-  .hotrod-hero { grid-template-columns: 1fr; gap: 28px; }
-  .hotrod-card-grid { grid-template-columns: 1fr 1fr; }
+@media (max-width: 420px) {
+  .VPHome .VPHomeContent > .container { padding: 0 12px; }
+  .hr-home { padding-top: 14px; }
+  .hr-hero { padding: 26px 15px; border-radius: 15px; }
+  .hr-hero-mark { width: 48px; height: 48px; border-radius: 13px; margin-bottom: 13px; }
+  .hr-hero-mark svg { width: 28px; height: 28px; }
+  .hr-home .hr-hero h1 { font-size: clamp(29px,8.5vw,36px); letter-spacing: -.04em; }
+  .hr-home .hr-lead { margin-top: 14px; }
+  .hr-actions { flex-direction: column; gap: 9px; margin-top: 19px; }
+  .hr-home .hr-button { width: 100%; }
+  .hr-home .hr-section-title { font-size: 19px; margin-top: 24px; }
+  .hr-home .hr-card { grid-template-columns: 40px minmax(0,1fr) 16px; padding: 13px; gap: 11px; }
+  .hr-icon-tile { width: 40px; height: 40px; border-radius: 10px; }
+  .hr-icon-tile svg { width: 22px; height: 22px; }
+  .hr-card-arrow { width: 16px; height: 16px; }
+  .hr-home .hr-card h3 { font-size: 15px; }
+  .hr-home .hr-card p { font-size: 13px; }
 }
-@media (max-width: 560px) {
-  .VPHome .VPHomeContent > .container { padding: 0 16px; }
-  .hotrod-landing { padding-top: 22px; }
-  .hotrod-hero { border-radius: 15px; padding: 22px 19px; }
-  .hotrod-flow { padding: 15px; }
-  .hotrod-card-grid { grid-template-columns: 1fr; }
-  .hotrod-actions { flex-direction: column; }
-  .hotrod-landing .hotrod-card { min-height: auto; }
-}
-@media (prefers-reduced-motion: reduce) { .hotrod-landing a { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .hr-home a { transition: none; transform: none !important; } }
