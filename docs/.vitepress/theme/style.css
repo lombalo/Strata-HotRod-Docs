@@ -172,3 +172,10 @@
   .hr-home .hr-card p { font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) { .hr-home a { transition: none; transform: none !important; } }
+/* Allow the scrollbar to consume viewport space even on 320px screens. */
+body { min-width: 0; }
+.VPHome > .vp-doc.container { width: 100%; max-width: 1160px; box-sizing: border-box; padding: 0 clamp(12px, 3vw, 32px); }
+@media (max-width: 360px) {
+  .VPNavBar .wrapper { padding-left: 12px; padding-right: 12px; }
+  .VPNavBarTitle .title { font-size: 13px; line-height: 1.2; }
+}
