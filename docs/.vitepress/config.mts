@@ -34,6 +34,8 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'Guide', link: '/guide/' },
+      { text: 'Benchmarks', link: '/benchmarks/' },
+      { text: 'Model Finder', link: '/model-finder/' },
       { text: 'Upstream', link: upstream }
     ],
     sidebar: sidebar(docsRoot),
