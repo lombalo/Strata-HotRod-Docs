@@ -2,41 +2,36 @@
 layout: home
 title: Strata-HotRod Community Docs
 landing:
-  label: Community-maintained documentation
-  title: "Run local inference with"
-  accent: "Strata-HotRod."
-  description: "Understand the engine, prepare your models, configure your runtime, and troubleshoot your setup with practical community guides."
+  label: "Strata-HotRod · Community documentation"
+  title: "Your guide to"
+  accent: "local inference."
+  description: "Get started with Strata-HotRod, understand its configuration, find engine resources and share practical knowledge with the community."
   actions:
-    - text: Getting started
+    - text: Read the guide
+      icon: book
       link: /guide/
-    - text: Upstream GitHub
+    - text: View source on GitHub
+      icon: git
       link: https://github.com/sangharshadhyeta/Strata-HotRod
-  workflowTitle: Local inference workflow
-  workflow:
-    - symbol: MODEL
-      title: Prepare the model
-      detail: Model format, packing and quantization
-    - symbol: CFG
-      title: Configure the runtime
-      detail: Hardware, memory and inference settings
-    - symbol: API
-      title: Run and validate
-      detail: Integration, benchmarks and troubleshooting
-  exploreTitle: Find your next step
+  exploreTitle: Explore the documentation
   cards:
-    - symbol: SETUP
-      title: Before you begin
-      description: Check what you need to prepare and record before setting up the engine.
+    - title: Getting ready
+      icon: terminal
+      description: Check your hardware, operating system and model details before setup.
       link: /guide/#before-you-begin
-    - symbol: DOCS
-      title: Documentation roadmap
-      description: Explore the planned model, configuration, API and performance references.
+    - title: Models, configuration & features
+      icon: layers
+      description: See the planned references for quantization, LoRA, MTP, vision and API usage.
       link: /guide/#documentation-roadmap
-    - symbol: PR
-      title: Improve the docs
-      description: Learn how to submit tested corrections and share your findings.
+    - title: Engine documentation
+      icon: book
+      description: Read current technical notes and instructions in the upstream repository.
+      link: https://github.com/sangharshadhyeta/Strata-HotRod/tree/main/docs
+    - title: Contribute to the docs
+      icon: git
+      description: Propose tested corrections, benchmarks and new tutorials.
       link: /guide/#contributing
-  note: "This independent community resource is in development. For current engine instructions and supported features, refer to the upstream repository."
+  note: "This independent community resource is in development. Confirm version-sensitive instructions against the upstream engine."
 ---
 
 <script setup>
