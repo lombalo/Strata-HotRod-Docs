@@ -5,16 +5,24 @@ landing:
   label: "Strata-HotRod · Community documentation"
   title: "Your guide to"
   accent: "local inference."
-  description: "Get started with Strata-HotRod, understand its configuration, find engine resources and share practical knowledge with the community."
+  description: "Get started with Strata-HotRod, discover models that fit your hardware, compare community benchmarks and explore the engine."
   actions:
     - text: Read the guide
       icon: book
       link: /guide/
-    - text: View source on GitHub
-      icon: git
-      link: https://github.com/sangharshadhyeta/Strata-HotRod
+    - text: Find your model
+      icon: chip
+      link: /model-finder/
   exploreTitle: Explore the documentation
   cards:
+    - title: Hardware Model Finder
+      icon: chip
+      description: Find documented models and quantizations that match your GPU, RAM, storage and context.
+      link: /model-finder/
+    - title: Benchmark Explorer
+      icon: gauge
+      description: Compare published decode and prefill speeds across hardware, models and measurement methods.
+      link: /benchmarks/
     - title: Getting ready
       icon: terminal
       description: Check your hardware, operating system and model details before setup.
@@ -33,9 +41,7 @@ landing:
       link: /guide/#contributing
   note: "This independent community resource is in development. Confirm version-sensitive instructions against the upstream engine."
 ---
-
 <script setup>
 import HomeLanding from './.vitepress/theme/HomeLanding.vue'
 </script>
-
 <HomeLanding />
