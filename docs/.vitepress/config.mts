@@ -25,26 +25,39 @@ function sidebar(dir: string, prefix = ''): any[] {
 }
 
 export default defineConfig({
-  title: 'Strata-HotRod Docs',
+  title: 'Strata-HotRod',
   description: 'Community-maintained documentation for Strata-HotRod',
   base: '/Strata-HotRod-Docs/',
   lang: 'en-US',
   lastUpdated: true,
+  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/Strata-HotRod-Docs/hotrod-mark.svg' }]],
   cleanUrls: false,
   themeConfig: {
+    logo: '/hotrod-mark.svg',
+    siteTitle: 'Strata-HotRod',
     nav: [
-      { text: 'Guide', link: '/guide/' },
+      { text: 'Docs', link: '/guide/', activeMatch: '^/guide/' },
       { text: 'Benchmarks', link: '/benchmarks/' },
-      { text: 'Model Finder', link: '/model-finder/' },
+      { text: 'Hardware Finder', link: '/model-finder/' },
       { text: 'Upstream', link: upstream }
     ],
-    sidebar: sidebar(docsRoot),
+    sidebar: {
+      '/guide/': [
+        { text: 'Documentation', items: sidebar(join(docsRoot, 'guide'), '/guide') },
+        { text: 'Tools', items: [{text:'Benchmarks', link:'/benchmarks/'}, {text:'Hardware Finder', link:'/model-finder/'}] },
+        { text: 'Reference', items: [{text:'Methodology', link:'/methodology/'}, {text:'Engine reference', link:upstream+'/tree/main/docs'}] }
+      ],
+      '/methodology/': [
+        { text: 'Reference', items: [{text:'Methodology', link:'/methodology/'}] },
+        { text: 'Tools', items: [{text:'Benchmarks',link:'/benchmarks/'},{text:'Hardware Finder',link:'/model-finder/'},{text:'Documentation',link:'/guide/'}] }
+      ]
+    },
     search: { provider: 'local' },
     socialLinks: [{ icon: 'github', link: repo }],
     editLink: {
       pattern: repo + '/edit/main/docs/:path',
       text: 'Edit this page on GitHub'
     },
-    footer: { message: 'Community-maintained · Not official upstream documentation' }
+    footer: { message: 'Community documentation · <a href="/Strata-HotRod-Docs/methodology/">Methodology & sources</a>' }
   }
 })

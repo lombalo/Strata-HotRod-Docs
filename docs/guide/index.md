@@ -1,25 +1,37 @@
+---
+title: Getting started
+---
 # Getting started
 
-Strata-HotRod is an experimental inference engine. This community-maintained documentation is being developed independently of the upstream project.
+Run local models with Strata-HotRod. Select a model and backend for your hardware, prepare the engine and model files, and establish a baseline benchmark.
 
-::: warning Work in progress
-These guides are not yet a substitute for the upstream instructions. Features and configuration can change between commits.
-:::
+## Choose your hardware
 
-## Before you begin
+| Task | Resource |
+| --- | --- |
+| Select a model and quantization | [Hardware Finder](/model-finder/) |
+| Compare published measurements | [Benchmarks](/benchmarks/) |
+| Check supported devices and releases | [Engine repository](https://github.com/sangharshadhyeta/Strata-HotRod) |
 
-- Check the [upstream repository](https://github.com/sangharshadhyeta/Strata-HotRod) for the latest supported hardware, model preparation and build instructions.
-- Record your operating system, CPU, GPU, available RAM and VRAM.
-- Record the engine commit and model format when reporting issues or benchmarks.
+## Installation
 
-## Documentation roadmap
+Clone the engine repository:
 
-- Installation and model preparation
-- Configuration and API
-- LoRA, MTP and vision
-- Memory management and performance
-- Troubleshooting and reproducible benchmarks
+```bash
+git clone https://github.com/sangharshadhyeta/Strata-HotRod.git
+cd Strata-HotRod
+```
+
+Follow the upstream installation instructions for your operating system, GPU backend and model format. [Installation and setup →](https://github.com/sangharshadhyeta/Strata-HotRod#install)
+
+## Configuration
+
+Review model paths, context length, KV cache, expert cache, MTP and backend settings in the [engine documentation](https://github.com/sangharshadhyeta/Strata-HotRod/tree/main/docs). Use the [Hardware Finder](/model-finder/) to generate a starting configuration fragment.
+
+## Run a benchmark
+
+Measure prompt processing and generation throughput with the engine's benchmark tools. Record the engine commit, model, quantization, context, GPU, RAM, operating system and relevant configuration. Compare the result with the [benchmark reports](/benchmarks/).
 
 ## Contributing
 
-Use **Edit this page on GitHub** to suggest a correction. For technical claims, include a source commit or reproducible test and avoid assuming behavior across engine versions.
+Share reproducible measurements or documentation improvements on [GitHub](https://github.com/lombalo/Strata-HotRod-Docs). See [methodology and sources](/methodology/) for details.
