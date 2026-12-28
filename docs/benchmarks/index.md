@@ -7,8 +7,15 @@ aside: false
 Explore published Strata-HotRod performance results across models, quantizations and hardware.
 
 <script setup>
+import BenchmarkArchive from '../.vitepress/theme/BenchmarkArchive.vue'
 import HotRodTools from '../.vitepress/theme/HotRodTools.vue'
 </script>
+
+## Complete report archive
+
+<BenchmarkArchive />
+
+## Selected throughput measurements
 
 <HotRodTools mode="benchmarks" />
 

@@ -18,7 +18,7 @@ const filtered = computed(() => data.benchmarks.filter(b =>
   (family.value === 'All' || b.family === family.value) &&
   (vendorFilter.value === 'All' || b.vendor === vendorFilter.value) &&
   (method.value === 'All' || b.method === method.value) &&
-  (metric.value !== 'prefill' || b.prefill != null) &&
+  (metric.value === 'prefill' ? b.prefill != null : b.decode != null) &&
   [b.family,b.quant,b.gpu,b.mode,b.os].join(' ').toLowerCase().includes(search.value.toLowerCase().trim())
 ).sort((a,b) => ordering.value === 'rate' ? value(b)[1]-value(a)[1] : b.date.localeCompare(a.date)))
 const max = computed(() => Math.max(1,...filtered.value.map(b => value(b)[1])))

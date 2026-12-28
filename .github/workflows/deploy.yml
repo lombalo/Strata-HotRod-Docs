@@ -31,6 +31,8 @@ jobs:
           else
             npm install --no-audit --no-fund
           fi
+      - name: Test benchmark data and planner
+        run: npm test
       - name: Validate and build documentation
         run: npm run docs:build
       - name: Upload Pages artifact
